@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 286 62" role="img" aria-labelledby="title desc">
+  <title id="title">Dinamik Temizlik</title>
+  <desc id="desc">Dinamik Temizlik özgün monogram ve yazı logosu</desc>
+  <g transform="translate(4 5)">
+    <rect x="1" y="1" width="50" height="50" rx="16" fill="#12203d"/>
+    <path d="M17 14h8.5c8.2 0 13.5 5.1 13.5 12s-5.3 12-13.5 12H17V14Zm7 6v12h1.3c4.4 0 7-2.1 7-6s-2.6-6-7-6H24Z" fill="#fff"/>
+    <path d="m42 6 2.1 5.2L49 13l-4.9 1.8L42 20l-2-5.2-4.9-1.8 4.9-1.8L42 6Z" fill="#d9b233"/>
+    <circle cx="10" cy="41" r="2" fill="#27b59a"/>
+  </g>
+  <text x="67" y="31" fill="#12203d" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" letter-spacing="-.7">dinamik</text>
+  <path d="M68 38h88" stroke="#d9b233" stroke-width="1.5"/>
+  <text x="68" y="52" fill="#617089" font-family="Arial,Helvetica,sans-serif" font-size="8.5" font-weight="700" letter-spacing="2.6">TEMİZLİK HİZMETLERİ</text>
+</svg>
