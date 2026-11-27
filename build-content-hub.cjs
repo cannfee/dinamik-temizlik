@@ -1,7 +1,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const root = __dirname;
-const domain = 'https://dinamiktemizlik.com';
+const domain = 'https://dinamiktemizlik.net';
 const phone = '+90 531 958 47 08';
 const articles = [
   {

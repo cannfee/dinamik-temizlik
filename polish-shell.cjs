@@ -40,7 +40,7 @@ function escapeAttr(value) { return String(value).replace(/&/g,'&amp;').replace(
 function addSeo(html, file, lang) {
   const title = html.match(/<title>([\s\S]*?)<\/title>/i)?.[1]?.trim() || 'Dinamik Temizlik';
   const description = attr(html, 'name="description"') || (lang === 'tr' ? 'İstanbul Avrupa Yakası’nda ev ve iş yerleri için temizlik hizmetleri.' : 'Cleaning services for homes and workplaces on Istanbul’s European Side.');
-  const canonical = html.match(/<link\b(?=[^>]*rel="canonical")(?=[^>]*href="([^"]+)")[^>]*>/i)?.[1] || 'https://dinamiktemizlik.com/';
+  const canonical = html.match(/<link\b(?=[^>]*rel="canonical")(?=[^>]*href="([^"]+)")[^>]*>/i)?.[1] || 'https://dinamiktemizlik.net/';
   const isArticle = /application\/ld\+json[\s\S]*?"@type"\s*:\s*"(?:BlogPosting|Article)"/i.test(html);
   const ogImage = attr(html, 'property="og:image"') || 'https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1200&h=630&q=84';
   const imageAlt = attr(html, 'property="og:image:alt"') || (lang === 'tr' ? 'Dinamik Temizlik hizmetleri' : 'Dinamik Temizlik cleaning services');
@@ -58,8 +58,8 @@ function addSeo(html, file, lang) {
   html = html.replace('</head>',`${social}</head>`);
   const rel = path.relative(root,file).replace(/\\/g,'/');
   if (rel === 'index.html' || rel === 'en/index.html') {
-    const org = {'@type':'Organization','@id':'https://dinamiktemizlik.com/#organization',name:'Dinamik Temizlik',url:'https://dinamiktemizlik.com/',telephone:'+905319584708',contactPoint:{'@type':'ContactPoint',telephone:'+905319584708',contactType:'customer support',availableLanguage:['Turkish','English']},areaServed:['Beylikdüzü','Esenyurt','Büyükçekmece','Bahçeşehir','Başakşehir','Bakırköy','Florya','Avcılar','Küçükçekmece']};
-    const graph={'@context':'https://schema.org','@graph':[org,{'@type':'WebSite','@id':'https://dinamiktemizlik.com/#website',url:'https://dinamiktemizlik.com/',name:'Dinamik Temizlik',inLanguage:['tr','en'],publisher:{'@id':'https://dinamiktemizlik.com/#organization'}}]};
+    const org = {'@type':'Organization','@id':'https://dinamiktemizlik.net/#organization',name:'Dinamik Temizlik',url:'https://dinamiktemizlik.net/',telephone:'+905319584708',contactPoint:{'@type':'ContactPoint',telephone:'+905319584708',contactType:'customer support',availableLanguage:['Turkish','English']},areaServed:['Beylikdüzü','Esenyurt','Büyükçekmece','Bahçeşehir','Başakşehir','Bakırköy','Florya','Avcılar','Küçükçekmece']};
+    const graph={'@context':'https://schema.org','@graph':[org,{'@type':'WebSite','@id':'https://dinamiktemizlik.net/#website',url:'https://dinamiktemizlik.net/',name:'Dinamik Temizlik',inLanguage:['tr','en'],publisher:{'@id':'https://dinamiktemizlik.net/#organization'}}]};
     html = html.replace('</head>',`<script type="application/ld+json">${JSON.stringify(graph)}</script></head>`);
   }
   return html;

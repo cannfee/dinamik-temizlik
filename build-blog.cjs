@@ -1,7 +1,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const root = __dirname;
-const domain = 'https://dinamiktemizlik.com';
+const domain = 'https://dinamiktemizlik.net';
 const published = '2026-11-15';
 const image = id => `https://images.unsplash.com/${id}?auto=format&fit=crop&w=1200&q=84`;
 const categories = {
