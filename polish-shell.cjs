@@ -7,8 +7,8 @@ const services = [
   ['İnşaat Sonrası Temizlik','Post-Renovation Cleaning','insaat-sonrasi-temizlik','post-construction-cleaning'],
   ['Villa & Rezidans','Villa & Residence','villa-rezidans-temizligi','villa-residence-cleaning'],
   ['Ofis & İşyeri','Office & Workplace','ofis-isyeri-temizligi','office-commercial-cleaning'],
+  ['Mutfak & Banyo Temizliği','Kitchen & Bathroom Cleaning','mutfak-banyo-detayli-temizlik','kitchen-bathroom-cleaning'],
   ['Koltuk & Yatak Yıkama','Sofa & Mattress Cleaning','koltuk-yatak-yikama','sofa-mattress-washing'],
-  ['Dış Cephe Cam','Exterior Window Cleaning','dis-cephe-cam-temizligi','exterior-window-cleaning'],
   ['Buharlı Temizlik','Steam Cleaning','buharli-dezenfeksiyon','steam-disinfection']
 ];
 const areas = [

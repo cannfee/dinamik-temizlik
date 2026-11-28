@@ -7,10 +7,10 @@ const photos = [
   'https://images.unsplash.com/photo-1773754532196-014342510e64?auto=format&fit=crop&w=1200&q=82',
   'https://images.unsplash.com/photo-1751945965597-71171ec7a458?auto=format&fit=crop&w=1200&q=82',
   'https://images.unsplash.com/photo-1781637590564-01c65dbf2039?auto=format&fit=crop&w=1200&q=82',
-  'https://images.unsplash.com/photo-1775178120132-f0ff7fd5cb40?auto=format&fit=crop&w=1200&q=82'
+  'https://images.pexels.com/photos/4239116/pexels-photo-4239116.jpeg?auto=compress&cs=tinysrgb&w=1200'
 ];
-const serviceSlugs = ['ev-temizligi','bos-ev-temizligi','insaat-sonrasi-temizlik','villa-rezidans-temizligi','ofis-isyeri-temizligi','dis-cephe-cam-temizligi','koltuk-yatak-yikama','buharli-dezenfeksiyon'];
-const serviceSlugsEn = ['home-cleaning','move-in-out-cleaning','post-construction-cleaning','villa-residence-cleaning','office-commercial-cleaning','exterior-window-cleaning','sofa-mattress-washing','steam-disinfection'];
+const serviceSlugs = ['ev-temizligi','bos-ev-temizligi','insaat-sonrasi-temizlik','villa-rezidans-temizligi','ofis-isyeri-temizligi','mutfak-banyo-detayli-temizlik','koltuk-yatak-yikama','buharli-dezenfeksiyon'];
+const serviceSlugsEn = ['home-cleaning','move-in-out-cleaning','post-construction-cleaning','villa-residence-cleaning','office-commercial-cleaning','kitchen-bathroom-cleaning','sofa-mattress-washing','steam-disinfection'];
 const areaSlugs = ['beylikduzu-temizlik-sirketi','esenyurt-temizlik-sirketi','buyukcekmece-temizlik-sirketi','bahcesehir-temizlik-sirketi','basaksehir-temizlik-sirketi','florya-bakirkoy-temizlik-sirketi','avcilar-temizlik-sirketi','kucukcekmece-temizlik-sirketi'];
 const areaSlugsEn = ['beylikduzu-cleaning-company','esenyurt-cleaning-company','buyukcekmece-cleaning-company','bahcesehir-cleaning-company','basaksehir-cleaning-company','florya-bakirkoy-cleaning-company','avcilar-cleaning-company','kucukcekmece-cleaning-company'];
 function allHtml(dir) {
